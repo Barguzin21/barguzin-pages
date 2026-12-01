@@ -1,0 +1,23 @@
+{
+  "name": "Barguzin — личный кинотеатр",
+  "short_name": "Barguzin",
+  "description": "Аниме, сериалы и фильмы: библиотека, прогресс, тир-листы, встроенный плеер.",
+  "lang": "ru",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Библиотека", "url": "/library", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Расписание", "url": "/schedule", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Тир-лист", "url": "/tiers", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

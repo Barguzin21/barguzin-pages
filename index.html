@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Barguzin</title>
+  <link rel="icon" href="/barguzin-pages/icon.svg" type="image/svg+xml" />
+  <!-- installable app: home-screen icon, standalone window (no service worker on purpose: every deploy shows up at once) -->
+  <link rel="manifest" href="/barguzin-pages/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/barguzin-pages/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Barguzin" />
+  <!-- open TLS to the API and the poster CDN while the app bundle downloads -->
+  <link rel="preconnect" href="https://barguzin-api.sirog-finansy.workers.dev" crossorigin />
+  <link rel="preconnect" href="https://shikimori.io" />
+  <link rel="preconnect" href="https://image.tmdb.org" />
+  <link rel="preconnect" href="https://kodikplayer.com" />
+  <link rel="preconnect" href="https://api.yani.tv" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- fonts don't block the first paint: the page shows with the fallback font and swaps when they arrive -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Dela+Gothic+One&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Dela+Gothic+One&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Dela+Gothic+One&display=swap" rel="stylesheet" /></noscript>
+  <script>try{document.documentElement.dataset.accent=localStorage.getItem('bz_accent')==='red'?'red':'white'}catch(e){}</script>
+  <script type="module" crossorigin src="/barguzin-pages/assets/index-D8hWQtR4.js"></script>
+  <link rel="modulepreload" crossorigin href="/barguzin-pages/assets/firebase-BI7YHN1S.js">
+  <link rel="modulepreload" crossorigin href="/barguzin-pages/assets/format-DYYfGOOA.js">
+  <link rel="modulepreload" crossorigin href="/barguzin-pages/assets/QueryClientProvider-P8c8q0Oi.js">
+  <link rel="modulepreload" crossorigin href="/barguzin-pages/assets/hooks-DhN_baj8.js">
+  <link rel="stylesheet" crossorigin href="/barguzin-pages/assets/index-BYdzLY5T.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
